@@ -33,6 +33,6 @@ export function filterProjectCatalog(projects, filters, includeEntry = () => tru
 
 // Las intervenciones compartidas aparecen en todos los departamentos que abarcan.
 export function getDepartmentProjects(projects, department, filters = {}) {
-  // return filterProjectCatalog(projects, filters, entry => entry.departments[0] === department);
-  return filterProjectCatalog(projects, filters, entry => entry.departments.includes(department));
+  return filterProjectCatalog(projects, filters, entry => entry.departments[0] === department);
+  //return filterProjectCatalog(projects, filters, entry => entry.departments.includes(department));
 }
